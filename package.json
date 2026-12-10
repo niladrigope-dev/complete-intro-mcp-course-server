@@ -5,7 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "save": "git rm -r --cached --ignore-unmatch node_modules && git add . && git commit -m \"Save MCP progress\" && git push -u origin HEAD"
+    "save": "git rm -r --cached --ignore-unmatch node_modules && git add . && git commit -m \"Save MCP progress\" && git push -u origin HEAD",
+    "start:course": "node mcp.js",
+    "start:system": "node awakening-system-mcp.js"
   },
   "keywords": [],
   "author": "",
