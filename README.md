@@ -59,3 +59,4 @@ MCP gives Codex tools to read and update this local game state. It does not chan
 - [Brian's setup notes](https://mcp.holt.courses/lessons/welcome/my-setup)
 - [First MCP server lesson](https://mcp.holt.courses/lessons/lets-build-mcp/my-first-mcp-server)
 - [Codex MCP setup](https://learn.chatgpt.com/docs/extend/mcp?surface=cli)
+[![M8ven Score](https://m8ven.ai/badge/mcp/niladrigope-dev-complete-intro-mcp-course-server-gmvyqp?v=5c56928d28ad287edfc178261a9a33bc)](https://m8ven.ai/mcp/niladrigope-dev-complete-intro-mcp-course-server-gmvyqp?s=readme)
